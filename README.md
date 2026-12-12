@@ -5,7 +5,7 @@
 `CLASSIQ` is an open-source, code-free R Shiny application providing a unified psychometric environment for dichotomous Classical Test Theory (CTT) item and distractor calibration, conditional standard error of measurement (CSEM) profiling, Spearman-Brown test-length prophecy, true-score attenuation correction, and test equating method comparison.
 
 ## Live Hosted Application
-- Launch directly in browser: `https://USERNAME_ANDA.shinyapps.io/CLASSIQ/`
+- Launch directly in browser: https://habib-rpn.shinyapps.io/CLASSIQ/
 
 ## Local Installation & Execution
 Requires R >= 4.0.0. Install dependencies and run locally:
